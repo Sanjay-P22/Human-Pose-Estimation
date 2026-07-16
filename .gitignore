@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+logs/
+workout_stats.csv
+assets/screenshots/*.png
+assets/demo_video/*.mp4
+.idea/
+.vscode/
+.DS_Store
